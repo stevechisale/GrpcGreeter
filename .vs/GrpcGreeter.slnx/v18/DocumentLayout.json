@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeter\\grpcgreeter\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|solutionrelative:grpcgreeter\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeter\\grpcgreeter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|solutionrelative:grpcgreeter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|c:\\users\\chisale.s\\source\\repos\\grpcgreeter\\grpcgreeter\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{8BA725D9-C942-4319-92A5-FB13D6442C80}|GrpcGreeter\\GrpcGreeter.csproj|solutionrelative:grpcgreeter\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GreeterService.cs",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Services\\GreeterService.cs",
+              "RelativeDocumentMoniker": "GrpcGreeter\\Services\\GreeterService.cs",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Services\\GreeterService.cs",
+              "RelativeToolTip": "GrpcGreeter\\Services\\GreeterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:13:20.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcGreeter\\Program.cs",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Program.cs",
+              "RelativeToolTip": "GrpcGreeter\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:04:51.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "greet.proto",
+              "DocumentMoniker": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Protos\\greet.proto",
+              "RelativeDocumentMoniker": "GrpcGreeter\\Protos\\greet.proto",
+              "ToolTip": "C:\\Users\\chisale.s\\source\\repos\\GrpcGreeter\\GrpcGreeter\\Protos\\greet.proto",
+              "RelativeToolTip": "GrpcGreeter\\Protos\\greet.proto",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-12-09T07:44:51.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
